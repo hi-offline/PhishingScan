@@ -1,0 +1,10 @@
+# Prints the main menu and available options to the console.
+print("\n" * 100)
+print("=======MENU=======")
+print()
+print("1- Escanear link")
+print("2- Escanear mensagem")
+print("3- Sair")
+print()
+print("Escolha sua opção(1-3):")
+user_input = input("> ")
