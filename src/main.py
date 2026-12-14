@@ -26,7 +26,10 @@ while True:
         user_input = int(user_input)
 
         if user_input == 1:
-            pass
+            print("\n" * 100)
+            print("Digite o link:")
+            link = input("> ")
+            analyze_link = True
 
         elif user_input == 2:
             print("\n" * 100)
