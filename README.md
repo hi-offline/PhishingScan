@@ -2,6 +2,16 @@
 
 Um programa desenvolvido em Python para identificar características suspeitas em URLs e mensagens, estimando o nível de risco de possíveis tentativas de phishing.
 
+---
+
+# 📚 DOCUMENTAÇÃO DO TRABALHO
+
+**Acesse o documento completo do projeto:**
+
+📄 [CLIQUE AQUI PARA ACESSAR O DOCUMENTO DO TRABALHO](https://docs.google.com/document/d/1T91F0t6HCIxqf3srgRCgPpp-OV40Zk2NexZeFlWScIk/edit)
+
+---
+
 ## 📌 Sobre o projeto
 
 O projeto tem como objetivo desenvolver um detector de phishing baseado em análise heurística. O sistema recebe links diretamente ou extrai URLs de mensagens fornecidas pelo usuário, aplicando critérios de avaliação para calcular uma pontuação de risco.
@@ -45,8 +55,6 @@ A pontuação é acumulada conforme os critérios identificados, sendo limitada 
 
 ## 📊 Classificação de risco
 
-Após a análise, o programa apresenta uma pontuação percentual e classifica o resultado em cinco níveis:
-
 | Pontuação | Classificação |
 |---|---|
 | 0–19 | Muito baixo |
@@ -86,15 +94,9 @@ Após a análise, o programa apresenta uma pontuação percentual e classifica o
    python main.py
    ```
 
-## 📚 Documento do trabalho
-
-O documento com a descrição e a documentação do trabalho está disponível no Google Docs:
-
-[📄 Acessar documento do trabalho](https://docs.google.com/document/d/1T91F0t6HCIxqf3srgRCgPpp-OV40Zk2NexZeFlWScIk/edit)
-
 ## ⚠️ Limitações
 
-Este projeto utiliza análise heurística, ou seja, identifica características frequentemente associadas a URLs suspeitas.
+Este projeto utiliza análise heurística, identificando características frequentemente associadas a URLs suspeitas.
 
 Uma pontuação elevada não comprova que um link seja malicioso, assim como uma pontuação baixa não garante sua segurança.
 
