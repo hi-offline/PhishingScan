@@ -1,10 +1,6 @@
 # 🛡️ Detector de Phishing
 
-Um programa desenvolvido em Python para identificar características suspeitas em URLs e mensagens, estimando o nível de risco de possíveis tentativas de phishing.
-
----
-
-# 📚 DOCUMENTAÇÃO DO TRABALHO
+## 📚 DOCUMENTAÇÃO DO TRABALHO
 
 **Acesse o documento completo do projeto:**
 
@@ -12,48 +8,56 @@ Um programa desenvolvido em Python para identificar características suspeitas e
 
 ---
 
-## 📌 Sobre o projeto
+## 1. Identificação da equipe
 
-O projeto tem como objetivo desenvolver um detector de phishing baseado em análise heurística. O sistema recebe links diretamente ou extrai URLs de mensagens fornecidas pelo usuário, aplicando critérios de avaliação para calcular uma pontuação de risco.
+**Integrantes (ordem alfabética):**
 
-A análise é centralizada em um único processador, permitindo que diferentes formas de entrada utilizem os mesmos critérios de avaliação.
+1. Benjamin Coelho da Silva
+2. Daniel Portela Santos
+3. Everton Murilo Ribeiro Pereira
+4. Hiago Fernando Costa dos Santos
+5. Lucas Gomes Pereira
+6. Vivian Rebeca de Souza Pereira
 
-## ⚙️ Funcionalidades
+- **Curso:** Interdisciplinar em Ciência e Tecnologia
+- **Instituição:** Universidade Federal do Maranhão (UFMA)
 
-O programa possui um menu interativo com três opções:
+## 2. Descrição do problema
 
-**1. Escanear link**
+O phishing é uma prática de fraude digital na qual criminosos utilizam mensagens e páginas falsas para enganar usuários e obter informações confidenciais, como senhas, dados bancários e informações pessoais.
 
-Permite inserir diretamente uma URL para análise.
+Um dos principais meios utilizados nesse tipo de golpe são links maliciosos enviados por e-mail, mensagens de texto e aplicativos de comunicação.
 
-**2. Escanear mensagem**
+O projeto busca contribuir para a identificação desses riscos, desenvolvendo uma ferramenta capaz de analisar URLs e reconhecer características frequentemente associadas a tentativas de phishing.
 
-Recebe uma mensagem de texto com múltiplas linhas, identifica o primeiro link encontrado e realiza sua análise.
+## 3. Fundamentos computacionais utilizados
 
-Para finalizar a inserção da mensagem, basta digitar `-y` em uma linha separada.
+O desenvolvimento do projeto utiliza conceitos fundamentais de programação em Python:
 
-**3. Sair**
+- **Variáveis:** armazenamento de informações, como links, mensagens e pontuações de risco.
+- **Estruturas condicionais:** verificação de características suspeitas e tomada de decisões durante a análise.
+- **Estruturas de repetição:** processamento de caracteres, análise de mensagens e funcionamento contínuo do menu.
+- **Listas:** armazenamento de palavras frequentemente associadas a tentativas de phishing.
+- **Manipulação de strings:** leitura, comparação e extração de informações presentes nas URLs e mensagens.
+- **Operadores lógicos e relacionais:** combinação de condições e comparação de valores para identificar padrões suspeitos.
 
-Encerra a execução do programa.
+## 4. Solução proposta
 
-## 🔍 Critérios de análise
+A solução consiste em um detector de phishing desenvolvido em Python, que analisa links individualmente ou extrai URLs de mensagens fornecidas pelo usuário.
 
-O sistema utiliza oito critérios heurísticos para estimar o nível de risco de uma URL:
+O programa utiliza um sistema heurístico de pontuação para identificar características potencialmente suspeitas. Cada característica encontrada acrescenta pontos ao nível de risco da URL.
 
-| Critério | Pontuação |
+Os critérios utilizados são:
+
+| Critério de análise | Pontuação |
 |---|---:|
-| Utilização de HTTP sem HTTPS | 15 pontos |
-| Presença de endereço IP direto | 25 pontos |
-| Presença de palavras suspeitas | 15 pontos |
-| URL com mais de 75 caracteres | 10 pontos |
-| Utilização de encurtadores de URL | 15 pontos |
-| Presença do caractere `@` | 25 pontos |
-| Excesso de caracteres especiais | 15 pontos |
-| Excesso de números | 10 pontos |
+| Utilização de HTTP sem HTTPS | +10 |
+| Presença de endereço IP direto | +25 |
+| Presença de palavras suspeitas | +10 |
+| URL com mais de 75 caracteres | +5 |
+| Utilização de encurtadores de URL | +15 |
 
-A pontuação é acumulada conforme os critérios identificados, sendo limitada a 100 pontos.
-
-## 📊 Classificação de risco
+Ao final da análise, o programa apresenta uma pontuação de risco de 0 a 100 e classifica o resultado em cinco níveis:
 
 | Pontuação | Classificação |
 |---|---|
@@ -63,49 +67,54 @@ A pontuação é acumulada conforme os critérios identificados, sendo limitada 
 | 60–79 | Alto |
 | 80–100 | Crítico |
 
-## 💻 Tecnologias utilizadas
+## 5. Protótipo
+
+O protótipo consiste no código-fonte desenvolvido em Python, responsável por realizar a análise heurística de URLs e identificar características potencialmente associadas a tentativas de phishing.
+
+**Repositório do projeto no GitHub:**
+
+🔗 [ACESSE AQUI O CÓDIGO-FONTE DO PROJETO](LINK_DO_REPOSITORIO_GITHUB)
+
+## 6. Funcionalidades
+
+- **Escanear link:** permite inserir diretamente uma URL para análise.
+- **Escanear mensagem:** permite inserir um texto com várias linhas, identificar o primeiro link presente e analisá-lo.
+- **Classificação de risco:** apresenta uma pontuação e uma classificação de acordo com as características encontradas.
+- **Menu interativo:** permite escolher entre as funcionalidades ou encerrar o programa.
+
+## 7. Tecnologias utilizadas
 
 - Python 3
-- Estruturas condicionais (`if`, `elif` e `else`)
-- Estruturas de repetição (`while` e `for`)
-- Manipulação de strings
-- Listas
-- Variáveis e operadores aritméticos
-- Análise heurística de URLs
+- Visual Studio Code
+- Git
+- GitHub
 
-## ▶️ Como executar
+## 8. Como executar o projeto
 
-1. Instale o Python 3.
-2. Clone este repositório:
+Clone o repositório:
 
-   ```bash
-   git clone URL_DO_REPOSITORIO
-   ```
+```bash
+git clone LINK_DO_REPOSITORIO_GITHUB
+```
 
-3. Entre na pasta do projeto:
+Entre na pasta do projeto:
 
-   ```bash
-   cd NOME_DO_PROJETO
-   ```
+```bash
+cd NOME_DO_PROJETO
+```
 
-4. Execute o programa:
+Execute o programa:
 
-   ```bash
-   python main.py
-   ```
+```bash
+python main.py
+```
 
-## ⚠️ Limitações
+## 9. Limitações do projeto
 
-Este projeto utiliza análise heurística, identificando características frequentemente associadas a URLs suspeitas.
+O detector utiliza análise heurística, ou seja, identifica características suspeitas previamente definidas. Ele não consulta bancos de dados externos de URLs maliciosas nem verifica diretamente o conteúdo ou a reputação dos sites.
 
-Uma pontuação elevada não comprova que um link seja malicioso, assim como uma pontuação baixa não garante sua segurança.
+Portanto, uma pontuação baixa não garante que um link seja seguro, assim como uma pontuação elevada não comprova que ele seja malicioso.
 
-O programa não consulta bancos de dados externos de ameaças nem verifica diretamente o conteúdo dos sites.
+## 10. Desenvolvimento
 
-## 👥 Desenvolvimento
-
-Projeto desenvolvido em colaboração, com divisão de tarefas entre os integrantes da equipe.
-
-## 📄 Licença
-
-Este projeto foi desenvolvido para fins educacionais e de aprendizado em programação e segurança da informação.
+Projeto desenvolvido em equipe como parte de uma atividade acadêmica do curso Interdisciplinar em Ciência e Tecnologia da Universidade Federal do Maranhão, com o objetivo de aplicar fundamentos de programação na construção de uma ferramenta de identificação de possíveis tentativas de phishing.
