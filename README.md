@@ -1,4 +1,4 @@
-# 🛡️ Detector de Phishing
+# 🛡️ PhishingScan
 
 ## 📚 DOCUMENTAÇÃO DO TRABALHO
 
@@ -71,9 +71,9 @@ Ao final da análise, o programa apresenta uma pontuação de risco de 0 a 100 e
 
 O protótipo consiste no código-fonte desenvolvido em Python, responsável por realizar a análise heurística de URLs e identificar características potencialmente associadas a tentativas de phishing.
 
-**Repositório do projeto no GitHub:**
+**Repositório oficial do projeto no GitHub:**
 
-🔗 [ACESSE AQUI O CÓDIGO-FONTE DO PROJETO](LINK_DO_REPOSITORIO_GITHUB)
+🔗 [ACESSE AQUI O CÓDIGO-FONTE DO PHISHINGSCAN](https://github.com/hi-offline/PhishingScan)
 
 ## 6. Funcionalidades
 
@@ -94,13 +94,13 @@ O protótipo consiste no código-fonte desenvolvido em Python, responsável por 
 Clone o repositório:
 
 ```bash
-git clone LINK_DO_REPOSITORIO_GITHUB
+git clone https://github.com/hi-offline/PhishingScan.git
 ```
 
 Entre na pasta do projeto:
 
 ```bash
-cd NOME_DO_PROJETO
+cd PhishingScan
 ```
 
 Execute o programa:
